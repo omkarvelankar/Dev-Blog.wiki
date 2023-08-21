@@ -21,34 +21,28 @@ Dynamics websites are the websites where data is loaded from the backend. It cha
 Things needed to develop a Static website: A simple static website consisting of web pages can be made using a simple word editor like notepad(my personal favorite).
 A simple HTML website.
 Fire up a Simple Notepad and write down a simple HTML code as below
-<pre>
-
-<html> 
-
-<head> 
-
-<title> Title of a Webpage </title> 
-
-</head> 
-
-<body>
+ <pre>
+&lt;html&gt; <br>
+&lt;head&gt; <br>
+&lt;title&gt; Title of a Webpage &lt;/title&gt; <br>
+&lt;/head&gt; <br>
+&lt;body&gt;
     
                
-<h1>My First Website webpage </h1> 
-
-<p> 
+&lt;h1&gt;My First Website webpage &lt;/h1&gt; <br>
+&lt;p&gt; 
 Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
-Lorem Ipsum has been the industry's standard dummy text ever since the 1500s when an unknown printer took a galley of
+Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of
 type and scrambled it to make a type specimen book. It has survived not only five centuries, but also
 the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s
 with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop
 publishing software like Aldus PageMaker including versions of Lorem Ipsum. 
-</p> 
-
-</body> 
-
-</html>
-</pre>
+&lt;/p&gt; <br>
+&lt;/body&gt; <br>
+&lt;/html&gt;
+    
+    
+ </pre>
     
     
  
