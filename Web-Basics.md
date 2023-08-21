@@ -5,7 +5,6 @@ Points covered:
 * [A simple HTML website.](https://omkarvelankar.github.io/Dev-s-Blog/#A-simple-HTML-website)
 * [How to Save an HTML file.](https://omkarvelankar.github.io/Dev-s-Blog/#How-to-Save-an-HTML-file)
 
-What is a Website?
 What is a website? Have you ever wondered? Many of you might even know what is a web site and think what kind of silly question is this?
 
 Well, silly might it seems. But is very important to know.
