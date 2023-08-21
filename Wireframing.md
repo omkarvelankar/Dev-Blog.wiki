@@ -1,44 +1,19 @@
-<div class="container content">
+Points covered:
 
-    <h1>Wireframing</h1> <br>
+* [What is a wireframe?](https://omkarvelankar.github.io/Dev-s-Blog/#whatisawireframe)
+* [What wireframes should include?](https://omkarvelankar.github.io/Dev-s-Blog/#What-wire-frames-should-include)
+* [What wireframes should not have?](https://omkarvelankar.github.io/Dev-s-Blog/#What-wireframes-should-not-have)
 
-    <img src="images/kelly-sikkema-ml1IgjV8OvY-unsplash.jpg" alt="" class="responsive"> <br><br><br>
+What is a wireframe?
+Before manufacturing a car or constructing a building, we must build its design on paper. Likewise, before making a website we need to design it on paper.
 
-    <p>Points covered:</p>
-    <ul>
-        <li> <a href="#whatisawireframe">What is a wireframe?</a></li>
-        <li> <a href="#What-wire-frames-should-include">What wireframes should include?</a></li>
-        <li><a href="#What-wireframes-should-not-have">What wireframes should not have?</a></li>
-    </ul>
+Wireframing is the first initial step in designing a website. It is the blueprint of the design of the webpage. One needs a basic understanding of wireframing to create websites. It is like creating a skeleton.
 
-
-    <h2 id="whatisawireframe">What is a wireframe?</h2>
-
-    <p>Before manufacturing a car or constructing a building, we must build its design on paper.
-        Likewise, before making a website we need to design it on paper.</p>
-
-
-    <p>Wireframing is the first initial step in designing a website. It is the blueprint of the design of the
-        webpage.
-        One needs a basic understanding of wireframing to create websites.
-        It is like creating a skeleton.</p>
-
-    <h2 id="What-wire-frames-should-include">What wireframes should include?</h2>
-
-    <ul>
-        <li>The type of content will be displayed on the web page (not the content itself)</li>
-        <li>Structure and Layout of the Webpage. </li>
-        <li>User Stories and Flow.</li>
-
-    </ul>
-
-
-    <h2 id="What-wireframes-should-not-have">What it should not include?</h2>
-    <ul>
-        <li>Colors.</li>
-        <li>Texts.</li>
-        <li>Images.</li>
-    </ul>
-
-    <hr>
-</div>
+What wireframes should include?
+The type of content will be displayed on the web page (not the content itself)
+Structure and Layout of the Webpage.
+User Stories and Flow.
+What it should not include?
+Colors.
+Texts.
+Images.
