@@ -21,6 +21,7 @@ Dynamics websites are the websites where data is loaded from the backend. It cha
 Things needed to develop a Static website: A simple static website consisting of web pages can be made using a simple word editor like notepad(my personal favorite).
 A simple HTML website.
 Fire up a Simple Notepad and write down a simple HTML code as below
+<pre>
 
 <html> 
 
@@ -47,6 +48,7 @@ publishing software like Aldus PageMaker including versions of Lorem Ipsum.
 </body> 
 
 </html>
+</pre>
     
     
  
